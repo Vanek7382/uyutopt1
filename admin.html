@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора — ТД «УютОпт»</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-left">
+                <span>г. Вологда</span>
+                <a href="tel:+79999999999" class="top-phone">8 (999) 999-99-99</a>
+            </div>
+            <div class="top-right">
+                <div class="auth-links">
+                    <span class="auth-btn" style="color: var(--primary);">Администратор</span>
+                    <span>/</span>
+                    <a href="./index.html" class="auth-btn">Выйти на сайт</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="./index.html" class="logo">
+                <span class="logo-title">ТД <b>«УЮТОПТ»</b></span>
+                <span class="logo-sub">Панель управления торговым домом</span>
+            </a>
+
+            <div class="header-actions">
+                <a href="./index.html" class="action-btn">
+                    <span class="action-text">← Вернуться в магазин</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="admin-layout">
+            <aside class="admin-sidebar">
+                <div class="admin-role-box">
+                    <div class="admin-role-title">Админ-панель</div>
+                    <div class="admin-role-sub">Управление каталогом и заказами</div>
+                </div>
+
+                <div class="admin-nav">
+                    <button type="button" class="admin-nav-btn active" data-admin-tab="products">Товары каталога</button>
+                    <button type="button" class="admin-nav-btn" data-admin-tab="categories">Категории товаров</button>
+                    <button type="button" class="admin-nav-btn" data-admin-tab="orders">Заказы клиентов</button>
+                </div>
+
+                <a href="./index.html" class="admin-back-link">← На главную страницу</a>
+            </aside>
+
+            <section>
+                <div class="admin-card" id="admin-tab-products">
+                    <div class="admin-card-header">
+                        <h1>Управление товарами</h1>
+                        <button type="button" class="btn btn-primary" id="openAddProductModal">+ Добавить товар</button>
+                    </div>
+
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Артикул</th>
+                                <th>Наименование товара</th>
+                                <th>Категория</th>
+                                <th>Опт</th>
+                                <th>Розница</th>
+                                <th>Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminProductsBody">
+                            <tr>
+                                <td><b>10452</b></td>
+                                <td>Швабра с автоматическим отжимом и ведром 12 л</td>
+                                <td>Хозтовары и уборка</td>
+                                <td>950 руб.</td>
+                                <td>1 490 руб.</td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button type="button" class="btn btn-info btn-sm js-edit-row">Изменить</button>
+                                        <button type="button" class="btn btn-danger btn-sm js-delete-row">Удалить</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><b>20819</b></td>
+                                <td>Набор махровых полотенец (3 шт., 100% хлопок)</td>
+                                <td>Текстиль для дома</td>
+                                <td>540 руб.</td>
+                                <td>890 руб.</td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button type="button" class="btn btn-info btn-sm js-edit-row">Изменить</button>
+                                        <button type="button" class="btn btn-danger btn-sm js-delete-row">Удалить</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><b>30114</b></td>
+                                <td>Кастрюля из нержавеющей стали с крышкой 5 л</td>
+                                <td>Посуда и кухня</td>
+                                <td>1 450 руб.</td>
+                                <td>2 100 руб.</td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button type="button" class="btn btn-info btn-sm js-edit-row">Изменить</button>
+                                        <button type="button" class="btn btn-danger btn-sm js-delete-row">Удалить</button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="admin-card" id="admin-tab-categories" style="display: none;">
+                    <div class="admin-card-header">
+                        <h2>Категории каталога</h2>
+                    </div>
+
+                    <form class="order-form" id="addCategoryForm" style="display: flex; gap: 10px; margin-bottom: 20px;">
+                        <input type="text" id="newCategoryName" placeholder="Название новой категории (например: Электротовары)" required>
+                        <button type="submit" class="btn btn-primary" style="flex-shrink: 0;">Добавить</button>
+                    </form>
+
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Название категории</th>
+                                <th>Файл страницы</th>
+                                <th>Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminCategoriesBody">
+                            <tr>
+                                <td>1</td>
+                                <td>Хозтовары и уборка</td>
+                                <td>./category-hoz.html</td>
+                                <td><button type="button" class="btn btn-danger btn-sm js-delete-row">Удалить</button></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Посуда и кухня</td>
+                                <td>./category-posuda.html</td>
+                                <td><button type="button" class="btn btn-danger btn-sm js-delete-row">Удалить</button></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Текстиль для дома</td>
+                                <td>./category-textile.html</td>
+                                <td><button type="button" class="btn btn-danger btn-sm js-delete-row">Удалить</button></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>Дача, сад и огород</td>
+                                <td>./category-garden.html</td>
+                                <td><button type="button" class="btn btn-danger btn-sm js-delete-row">Удалить</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="admin-card" id="admin-tab-orders" style="display: none;">
+                    <div class="admin-card-header">
+                        <h2>Заказы покупателей</h2>
+                    </div>
+
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>№ Заказа</th>
+                                <th>Покупатель / Тип</th>
+                                <th>Доставка и оплата</th>
+                                <th>Сумма</th>
+                                <th>Статус заказа</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><b>№ 1049</b><br><span style="font-size: 12px; color: var(--text-muted);">03.12.2026</span></td>
+                                <td>ООО «СтройМаркет»<br><span style="font-size: 12px; color: var(--text-muted);">ИНН 3525000000 • Опт</span></td>
+                                <td>Доставка автопарком<br><span style="font-size: 12px; color: var(--text-muted);">Счёт с НДС</span></td>
+                                <td><b>18 450 руб.</b></td>
+                                <td>
+                                    <select class="admin-select js-order-status">
+                                        <option value="new" selected>Новый заказ</option>
+                                        <option value="work">Собирается на складе</option>
+                                        <option value="done">Выполнен и отгружен</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><b>№ 1048</b><br><span style="font-size: 12px; color: var(--text-muted);">01.12.2026</span></td>
+                                <td>Иванов Иван Иванович<br><span style="font-size: 12px; color: var(--text-muted);">8 (999) 999-99-99 • Розница</span></td>
+                                <td>Самовывоз со склада<br><span style="font-size: 12px; color: var(--text-muted);">Картой при получении</span></td>
+                                <td><b>2 690 руб.</b></td>
+                                <td>
+                                    <select class="admin-select js-order-status">
+                                        <option value="new">Новый заказ</option>
+                                        <option value="work" selected>Собирается на складе</option>
+                                        <option value="done">Выполнен и отгружен</option>
+                                    </select>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-logo">ТД «УЮТОПТ»</div>
+                <p>Многопрофильный оптово-розничный торговый дом. Поставки товаров народного потребления напрямую от производителей.</p>
+            </div>
+            <div>
+                <h4>Разделы</h4>
+                <ul>
+                    <li><a href="./index.html">Главная страница</a></li>
+                    <li><a href="./category-hoz.html">Каталог товаров</a></li>
+                    <li><a href="./profile.html">Личный кабинет</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Телефон: <b>8 (999) 999-99-99</b></p>
+                <p>Почта: example@mail.ru</p>
+                <p>Адрес: г. Вологда</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Торговый дом «УютОпт». Все права защищены.</div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="adminProductModal">
+        <div class="modal-window" style="max-width: 600px;">
+            <button type="button" class="modal-close" id="closeAdminModal">&times;</button>
+            <h2 style="font-size: 20px; margin-bottom: 18px;" id="adminModalTitle">Добавить новый товар</h2>
+
+            <form class="admin-form order-form" id="adminProductForm">
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label class="form-label">Артикул *</label>
+                        <input type="text" id="prodArt" placeholder="10705" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Категория *</label>
+                        <select id="prodCategory">
+                            <option value="Хозтовары и уборка">Хозтовары и уборка</option>
+                            <option value="Посуда и кухня">Посуда и кухня</option>
+                            <option value="Текстиль для дома">Текстиль для дома</option>
+                            <option value="Дача, сад и огород">Дача, сад и огород</option>
+                            <option value="Бытовая химия">Бытовая химия</option>
+                            <option value="Пластиковые изделия">Пластиковые изделия</option>
+                            <option value="Интерьер и декор">Интерьер и декор</option>
+                            <option value="Сезонные товары">Сезонные товары</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Наименование товара *</label>
+                    <input type="text" id="prodTitle" placeholder="Ведро пластиковое мерное 10 л" required>
+                </div>
+
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label class="form-label">Оптовая цена (руб.) *</label>
+                        <input type="number" id="prodOpt" placeholder="180" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Розничная цена (руб.) *</label>
+                        <input type="number" id="prodRetail" placeholder="320" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Краткое описание</label>
+                    <textarea id="prodDesc" rows="2" placeholder="Описание, материал, размеры и фасовка..."></textarea>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="submit" class="btn btn-primary btn-full">Сохранить товар</button>
+                    <button type="button" class="btn btn-outline" id="cancelAdminModal">Отмена</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./cart.js"></script>
+    <script>
+        const adminNavBtns = document.querySelectorAll('.admin-nav-btn');
+        const adminTabs = {
+            products: document.getElementById('admin-tab-products'),
+            categories: document.getElementById('admin-tab-categories'),
+            orders: document.getElementById('admin-tab-orders')
+        };
+
+        adminNavBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                adminNavBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                Object.values(adminTabs).forEach(tab => tab.style.display = 'none');
+                adminTabs[btn.dataset.adminTab].style.display = 'block';
+            });
+        });
+
+        const adminModal = document.getElementById('adminProductModal');
+        document.getElementById('openAddProductModal').addEventListener('click', () => {
+            document.getElementById('adminProductForm').reset();
+            adminModal.classList.add('active');
+        });
+        document.getElementById('closeAdminModal').addEventListener('click', () => adminModal.classList.remove('active'));
+        document.getElementById('cancelAdminModal').addEventListener('click', () => adminModal.classList.remove('active'));
+
+        document.getElementById('adminProductForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const art = document.getElementById('prodArt').value.trim();
+            const cat = document.getElementById('prodCategory').value;
+            const title = document.getElementById('prodTitle').value.trim();
+            const opt = formatPrice(document.getElementById('prodOpt').value);
+            const retail = formatPrice(document.getElementById('prodRetail').value);
+
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+                <td><b>${art}</b></td>
+                <td>${title}</td>
+                <td>${cat}</td>
+                <td>${opt} руб.</td>
+                <td>${retail} руб.</td>
+                <td>
+                    <div class="table-actions">
+                        <button type="button" class="btn btn-info btn-sm js-edit-row">Изменить</button>
+                        <button type="button" class="btn btn-danger btn-sm js-delete-row">Удалить</button>
+                    </div>
+                </td>
+            `;
+            document.getElementById('adminProductsBody').prepend(tr);
+            adminModal.classList.remove('active');
+            showToast('Товар добавлен в список');
+        });
+
+        document.getElementById('addCategoryForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const input = document.getElementById('newCategoryName');
+            const name = input.value.trim();
+            if (!name) return;
+
+            const tbody = document.getElementById('adminCategoriesBody');
+            const nextId = tbody.children.length + 1;
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+                <td>${nextId}</td>
+                <td>${name}</td>
+                <td>./category-new.html</td>
+                <td><button type="button" class="btn btn-danger btn-sm js-delete-row">Удалить</button></td>
+            `;
+            tbody.appendChild(tr);
+            input.value = '';
+            showToast('Категория добавлена');
+        });
+
+        document.addEventListener('click', (e) => {
+            if (e.target.classList.contains('js-delete-row')) {
+                e.target.closest('tr').remove();
+                showToast('Запись удалена');
+            }
+            if (e.target.classList.contains('js-edit-row')) {
+                adminModal.classList.add('active');
+            }
+        });
+
+        document.addEventListener('change', (e) => {
+            if (e.target.classList.contains('js-order-status')) {
+                showToast('Статус заказа обновлён');
+            }
+        });
+    </script>
+</body>
+</html>

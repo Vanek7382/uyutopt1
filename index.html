@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТД «УютОпт» — Оптово-розничный торговый дом</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-left">
+                <span>г. Вологда</span>
+                <a href="tel:+79999999999" class="top-phone">8 (999) 999-99-99</a>
+            </div>
+            <div class="top-right">
+                <nav class="top-links">
+                    <a href="#about">О компании</a>
+                    <a href="#wholesale">Оптовикам</a>
+                    <a href="#contacts">Контакты</a>
+                </nav>
+                <div class="auth-links">
+                    <a href="./login.html" class="auth-btn">Вход</a>
+                    <span>/</span>
+                    <a href="./register.html" class="auth-btn">Регистрация</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="./index.html" class="logo">
+                <span class="logo-title">ТД <b>«УЮТОПТ»</b></span>
+                <span class="logo-sub">Оптовые поставки с 2012 года</span>
+            </a>
+
+            <div class="search-box">
+                <input type="text" placeholder="Поиск по каталогу (например: швабра, кастрюля)...">
+                <button type="button" class="btn btn-primary">Найти</button>
+            </div>
+
+            <div class="header-actions">
+                <a href="./register.html" class="action-btn">
+                    <img src="./images/icon-user.png" alt="Кабинет" class="action-icon-img">
+                    <span class="action-text">Кабинет</span>
+                </a>
+                <a href="./cart.html" class="action-btn cart-btn">
+                    <img src="./images/icon-cart.png" alt="Корзина" class="action-icon-img">
+                    <span class="action-text">Корзина</span>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-grid">
+            <aside class="sidebar">
+                <div class="sidebar-title">Каталог товаров</div>
+                <ul class="category-list">
+                    <li><a href="./index.html" class="active">Главная / Популярное</a></li>
+                    <li><a href="./category-hoz.html">Хозтовары и уборка</a></li>
+                    <li><a href="./category-posuda.html">Посуда и кухня</a></li>
+                    <li><a href="./category-textile.html">Текстиль для дома</a></li>
+                    <li><a href="./category-garden.html">Дача, сад и огород</a></li>
+                    <li><a href="./category-chem.html">Бытовая химия</a></li>
+                    <li><a href="./category-plastic.html">Пластиковые изделия</a></li>
+                    <li><a href="./category-decor.html">Интерьер и декор</a></li>
+                    <li><a href="./category-season.html">Сезонные товары</a></li>
+                </ul>
+            </aside>
+
+            <div class="banners-grid">
+                <div class="banner banner-big" style="background-color: #334155;">
+                    <img src="./images/banner-main.png" alt="Прямые оптовые поставки товаров для дома и бизнеса" class="banner-bg">
+                    <div class="banner-badges">
+                        <span class="badge badge-green">Новинка</span>
+                        <span class="badge badge-orange">Хит продаж</span>
+                    </div>
+                    <div class="banner-info">
+                        <h1>Прямые оптовые поставки товаров для дома и бизнеса</h1>
+                        <p>Более 15 000 позиций в наличии на складе. Скидки до 35% для оптовиков.</p>
+                        <a href="#catalog" class="btn btn-primary">Перейти в каталог →</a>
+                    </div>
+                </div>
+
+                <div class="banner banner-small" style="background-color: #475569;">
+                    <img src="./images/banner-textile.png" alt="Текстиль от 98 руб." class="banner-bg">
+                    <div class="banner-badges">
+                        <span class="badge badge-red">Акция</span>
+                    </div>
+                    <div class="banner-info">
+                        <h3>Текстиль от 98 руб.</h3>
+                        <a href="./category-textile.html" class="btn btn-dark">В раздел →</a>
+                    </div>
+                </div>
+
+                <div class="banner banner-small" style="background-color: #0f766e;">
+                    <img src="./images/banner-posuda.png" alt="Посуда для дома и кафе" class="banner-bg">
+                    <div class="banner-badges">
+                        <span class="badge badge-red">Акция</span>
+                    </div>
+                    <div class="banner-info">
+                        <h3>Посуда для дома и кафе</h3>
+                        <a href="./category-posuda.html" class="btn btn-dark">В раздел →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-grid">
+                <div class="about-info">
+                    <span class="about-tag">О торговом доме</span>
+                    <h2>Надёжный поставщик товаров для дома и бизнеса с 2012 года</h2>
+                    <p>ТД «УютОпт» объединяет прямые контракты с более чем 40 заводами-производителями, собственные складские комплексы и отлаженную логистику по всему Северо-Западному региону.</p>
+                    <p>Мы обеспечиваем бесперебойные поставки как для крупных розничных сетей и магазинов, так и для частных покупателей.</p>
+                    <div class="about-actions">
+                        <a href="#wholesale" class="btn btn-primary">Условия сотрудничества</a>
+                        <a href="#contacts" class="btn btn-outline">Реквизиты и склад</a>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-num">12 000 м²</div>
+                        <h4>Собственный склад</h4>
+                        <p>Более 15 000 позиций всегда в наличии и готовы к отгрузке в день оплаты.</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">24 часа</div>
+                        <h4>Свой автопарк</h4>
+                        <p>Оперативная доставка по городу и области транспортом компании.</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">С НДС</div>
+                        <h4>Работаем с юрлицами</h4>
+                        <p>Полный пакет закрывающих документов, ЭДО и работа по договору.</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">До 30 дней</div>
+                        <h4>Отсрочка платежа</h4>
+                        <p>Индивидуальные финансовые условия для постоянных партнёров.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog" id="catalog">
+            <div class="section-top">
+                <h2>Популярные товары</h2>
+            </div>
+
+            <div class="products-grid">
+                <article class="product-card"
+                    data-art="Арт. 10452 • Хозтовары"
+                    data-title="Швабра с автоматическим отжимом и ведром 12 л"
+                    data-desc="Удобный комплект для влажной уборки без контакта рук с водой. Ведро разделено на два отсека: для полоскания и отжима."
+                    data-material="Пластик, нержавеющая сталь, микрофибра"
+                    data-size="Объём ведра 12 л, длина ручки 125 см"
+                    data-pack="В коробке: 6 шт."
+                    data-country="Россия"
+                    data-opt-label="Опт (от 10 шт.):"
+                    data-opt-price="950 руб."
+                    data-retail-price="1 490 руб.">
+                    <span class="badge badge-green card-badge">Новинка</span>
+                    <div class="product-img js-open-modal">
+                        <img src="./images/10452.png" alt="Швабра с автоматическим отжимом">
+                    </div>
+                    <div class="product-meta">Арт. 10452 • Хозтовары</div>
+                    <h3 class="product-name js-open-modal">Швабра с автоматическим отжимом и ведром 12 л</h3>
+                    <div class="price-box">
+                        <div class="price-row opt">
+                            <span>Опт (от 10 шт.):</span>
+                            <strong>950 руб.</strong>
+                        </div>
+                        <div class="price-row retail">
+                            <span>Розница:</span>
+                            <span>1 490 руб.</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                        <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                    </div>
+                </article>
+
+                <article class="product-card"
+                    data-art="Арт. 20819 • Текстиль"
+                    data-title="Набор махровых полотенец (3 шт., 100% хлопок)"
+                    data-desc="Мягкие гипоаллергенные полотенца высокой плотности. Отлично впитывают влагу и сохраняют цвет после многократных стирок."
+                    data-material="100% хлопок, плотность 420 г/м²"
+                    data-size="30×50 см, 50×80 см, 70×130 см"
+                    data-pack="В упаковке: 10 наборов"
+                    data-country="Узбекистан"
+                    data-opt-label="Опт (от 20 уп.):"
+                    data-opt-price="540 руб."
+                    data-retail-price="890 руб.">
+                    <span class="badge badge-red card-badge">Акция</span>
+                    <div class="product-img js-open-modal">
+                        <img src="./images/20819.png" alt="Набор махровых полотенец">
+                    </div>
+                    <div class="product-meta">Арт. 20819 • Текстиль</div>
+                    <h3 class="product-name js-open-modal">Набор махровых полотенец (3 шт., 100% хлопок)</h3>
+                    <div class="price-box">
+                        <div class="price-row opt">
+                            <span>Опт (от 20 уп.):</span>
+                            <strong>540 руб.</strong>
+                        </div>
+                        <div class="price-row retail">
+                            <span>Розница:</span>
+                            <span>890 руб.</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                        <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                    </div>
+                </article>
+
+                <article class="product-card"
+                    data-art="Арт. 30114 • Посуда"
+                    data-title="Кастрюля из нержавеющей стали с крышкой 5 л"
+                    data-desc="Кастрюля с многослойным капсульным дном для равномерного нагрева. Подходит для всех типов плит, включая индукционные."
+                    data-material="Нержавеющая сталь AISI 304, закалённое стекло"
+                    data-size="Объём 5 л, диаметр 24 см"
+                    data-pack="В коробке: 4 шт."
+                    data-country="Россия"
+                    data-opt-label="Опт (от 6 шт.):"
+                    data-opt-price="1 450 руб."
+                    data-retail-price="2 100 руб.">
+                    <span class="badge badge-orange card-badge">Хит</span>
+                    <div class="product-img js-open-modal">
+                        <img src="./images/30114.png" alt="Кастрюля из нержавеющей стали">
+                    </div>
+                    <div class="product-meta">Арт. 30114 • Посуда</div>
+                    <h3 class="product-name js-open-modal">Кастрюля из нержавеющей стали с крышкой 5 л</h3>
+                    <div class="price-box">
+                        <div class="price-row opt">
+                            <span>Опт (от 6 шт.):</span>
+                            <strong>1 450 руб.</strong>
+                        </div>
+                        <div class="price-row retail">
+                            <span>Розница:</span>
+                            <span>2 100 руб.</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                        <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                    </div>
+                </article>
+
+                <article class="product-card"
+                    data-art="Арт. 40991 • Пластик"
+                    data-title="Контейнер пищевой герметичный с клапаном 2 л"
+                    data-desc="Герметичный пищевой контейнер с четырьмя защёлками и паровым клапаном. Можно использовать в СВЧ-печи и морозильной камере."
+                    data-material="Пищевой полипропилен (без БФА)"
+                    data-size="21 × 15 × 9 см (2 л)"
+                    data-pack="В коробке: 30 шт."
+                    data-country="Россия"
+                    data-opt-label="Опт (от 30 шт.):"
+                    data-opt-price="180 руб."
+                    data-retail-price="320 руб.">
+                    <div class="product-img js-open-modal">
+                        <img src="./images/40991.png" alt="Контейнер пищевой герметичный">
+                    </div>
+                    <div class="product-meta">Арт. 40991 • Пластик</div>
+                    <h3 class="product-name js-open-modal">Контейнер пищевой герметичный с клапаном 2 л</h3>
+                    <div class="price-box">
+                        <div class="price-row opt">
+                            <span>Опт (от 30 шт.):</span>
+                            <strong>180 руб.</strong>
+                        </div>
+                        <div class="price-row retail">
+                            <span>Розница:</span>
+                            <span>320 руб.</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                        <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="wholesale-banner" id="wholesale">
+            <div class="wholesale-text">
+                <h2>Сотрудничество с магазинами, ИП и организациями</h2>
+                <p>Торговый дом «УютОпт» является официальным дистрибьютором более 40 российских и зарубежных заводов. Мы обеспечиваем регулярные поставки, маркетинговую поддержку и гибкую систему скидок.</p>
+                <ul class="check-list">
+                    <li>Минимальная сумма оптового заказа — от 10 000 руб.</li>
+                    <li>Бесплатная доставка по городу при заказе от 25 000 руб.</li>
+                    <li>Персональный менеджер и резервирование товара на складе</li>
+                </ul>
+                <div class="wholesale-actions">
+                    <a href="./register.html" class="btn btn-primary">Стать оптовым партнёром</a>
+                    <a href="./category-hoz.html" class="btn btn-outline">Перейти в каталог</a>
+                </div>
+            </div>
+
+            <div class="wholesale-steps">
+                <h3>Как сделать оптовый заказ</h3>
+                <div class="step-item">
+                    <span class="step-num">01</span>
+                    <div>
+                        <h4>Регистрация юрлица или ИП</h4>
+                        <p>Укажите реквизиты компании при регистрации, чтобы открыть доступ к оптовым ценам.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <span class="step-num">02</span>
+                    <div>
+                        <h4>Сборка заказа в корзине</h4>
+                        <p>Добавьте нужные позиции из каталога — система автоматически рассчитает оптовую скидку.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <span class="step-num">03</span>
+                    <div>
+                        <h4>Счёт, оплата и отгрузка за 24 часа</h4>
+                        <p>Выставим счёт с НДС, подготовим документы в ЭДО и доставим товар нашим автопарком.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-logo">ТД «УЮТОПТ»</div>
+                <p>Многопрофильный оптово-розничный торговый дом. Поставки товаров народного потребления напрямую от производителей.</p>
+            </div>
+            <div>
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="#catalog">Каталог товаров</a></li>
+                    <li><a href="#wholesale">Оптовым клиентам</a></li>
+                    <li><a href="#delivery">Доставка и возврат</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Телефон: <b>8 (999) 999-99-99</b></p>
+                <p>Почта: example@mail.ru</p>
+                <p>Адрес: г. Вологда</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Торговый дом «УютОпт». Все права защищены.</div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-window">
+            <button type="button" class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-img">
+                    <img src="" alt="" id="mImg">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-meta" id="mArt"></div>
+                    <h2 class="modal-title" id="mTitle"></h2>
+                    <p class="modal-desc" id="mDesc"></p>
+
+                    <div class="modal-specs">
+                        <div class="spec-row">
+                            <span>Материал / состав:</span>
+                            <strong id="mMaterial"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Размеры / объём:</span>
+                            <strong id="mSize"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Фасовка (упаковка):</span>
+                            <strong id="mPack"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Страна производства:</span>
+                            <strong id="mCountry"></strong>
+                        </div>
+                    </div>
+
+                    <div class="modal-prices">
+                        <div class="price-row opt">
+                            <span id="mOptLabel"></span>
+                            <strong id="mOptPrice"></strong>
+                        </div>
+                        <div class="price-row retail">
+                            <span>Розничная цена:</span>
+                            <span id="mRetailPrice"></span>
+                        </div>
+                    </div>
+
+                    <div class="modal-actions">
+                        <button type="button" class="btn btn-primary btn-full" id="modalAddCart">Добавить в корзину</button>
+                        <button type="button" class="btn btn-outline" id="modalCloseBtn">Закрыть</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('productModal');
+        const openTriggers = document.querySelectorAll('.js-open-modal');
+        const closeBtnTop = document.getElementById('modalClose');
+        const closeBtnBottom = document.getElementById('modalCloseBtn');
+
+        openTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const card = trigger.closest('.product-card');
+                const img = card.querySelector('.product-img img');
+
+                document.getElementById('mImg').src = img.getAttribute('src');
+                document.getElementById('mImg').alt = card.dataset.title;
+                document.getElementById('mArt').textContent = card.dataset.art;
+                document.getElementById('mTitle').textContent = card.dataset.title;
+                document.getElementById('mDesc').textContent = card.dataset.desc;
+                document.getElementById('mMaterial').textContent = card.dataset.material;
+                document.getElementById('mSize').textContent = card.dataset.size;
+                document.getElementById('mPack').textContent = card.dataset.pack;
+                document.getElementById('mCountry').textContent = card.dataset.country;
+                document.getElementById('mOptLabel').textContent = card.dataset.optLabel;
+                document.getElementById('mOptPrice').textContent = card.dataset.optPrice;
+                document.getElementById('mRetailPrice').textContent = card.dataset.retailPrice;
+
+                modal.classList.add('active');
+            });
+        });
+
+        function closeModal() {
+            modal.classList.remove('active');
+        }
+
+        closeBtnTop.addEventListener('click', closeModal);
+        closeBtnBottom.addEventListener('click', closeModal);
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
+                closeModal();
+            }
+        });
+    </script>
+    <script src="./cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — ТД «УютОпт»</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-left">
+                <span>г. Вологда, Окружное шоссе, д. 15</span>
+                <a href="tel:+79999999999" class="top-phone">8 (999) 999-99-99</a>
+            </div>
+            <div class="top-right">
+                <nav class="top-links">
+                    <a href="./index.html#about">О компании</a>
+                    <a href="./index.html#wholesale">Оптовикам</a>
+                    <a href="./index.html#contacts">Контакты</a>
+                </nav>
+                <div class="auth-links">
+                    <a href="./login.html" class="auth-btn">Вход</a>
+                    <span>/</span>
+                    <a href="./register.html" class="auth-btn" style="color: var(--primary);">Регистрация</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="./index.html" class="logo">
+                <span class="logo-title">ТД <b>«УЮТОПТ»</b></span>
+                <span class="logo-sub">Оптовые поставки с 2012 года</span>
+            </a>
+
+            <div class="search-box">
+                <input type="text" placeholder="Поиск по каталогу (например: швабра, кастрюля)...">
+                <button type="button" class="btn btn-primary">Найти</button>
+            </div>
+
+            <div class="header-actions">
+                <a href="./register.html" class="action-btn">
+                    <img src="./images/icon-user.png" alt="Кабинет" class="action-icon-img">
+                    <span class="action-text">Кабинет</span>
+                </a>
+                <a href="./cart.html" class="action-btn cart-btn">
+                    <img src="./images/icon-cart.png" alt="Корзина" class="action-icon-img">
+                    <span class="action-text">Корзина</span>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="auth-wrapper">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <h1>Регистрация</h1>
+                    <p>Создайте личный кабинет для оформления заказов и доступа к оптовым ценам</p>
+                </div>
+
+                <form action="#" method="POST" class="auth-form">
+                    <div class="form-group">
+                        <label class="form-label">Статус покупателя</label>
+                        <div class="role-selector">
+                            <label class="role-option">
+                                <input type="radio" name="client_type" value="retail" checked>
+                                <span>Частное лицо (Розница)</span>
+                            </label>
+                            <label class="role-option">
+                                <input type="radio" name="client_type" value="opt">
+                                <span>Юрлицо / ИП (Опт)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fullname" class="form-label">ФИО контактного лица *</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Иванов Иван Иванович" required>
+                    </div>
+
+                    <div class="form-row-2" id="company-group" style="display: none;">
+                        <div class="form-group">
+                            <label for="company_name" class="form-label">Название организации *</label>
+                            <input type="text" id="company_name" name="company_name" placeholder="ООО «СтройМаркет»">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="inn" class="form-label">ИНН *</label>
+                            <input type="text" id="inn" name="inn" maxlength="12" placeholder="3525000000">
+                        </div>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Электронная почта *</label>
+                            <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Контактный телефон *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="8 (999) 999-99-99" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password" class="form-label">Пароль *</label>
+                        <input type="password" id="password" name="password" placeholder="Минимум 6 символов" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password_confirm" class="form-label">Повторите пароль *</label>
+                        <input type="password" id="password_confirm" name="password_confirm" placeholder="Повторите пароль" required>
+                    </div>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" required checked>
+                        <span>Я согласен на обработку персональных данных и принимаю условия сотрудничества</span>
+                    </label>
+
+                    <button type="submit" class="btn btn-primary btn-full btn-lg">Зарегистрироваться</button>
+                </form>
+
+                <div class="auth-footer">
+                    Уже есть аккаунт в ТД «УютОпт»? <a href="./login.html">Войти в кабинет</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-logo">ТД «УЮТОПТ»</div>
+                <p>Многопрофильный оптово-розничный торговый дом. Поставки товаров народного потребления напрямую от производителей.</p>
+            </div>
+            <div>
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="./index.html#catalog">Популярные товары</a></li>
+                    <li><a href="./index.html#wholesale">Оптовым клиентам</a></li>
+                    <li><a href="./index.html#about">О торговом доме</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Телефон: <b>8 (999) 999-99-99</b></p>
+                <p>Почта: example@mail.ru</p>
+                <p>Адрес: г. Вологда, Окружное шоссе, д. 15</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Торговый дом «УютОпт». Все права защищены.</div>
+        </div>
+    </footer>
+
+    <script>
+        const roleRadios = document.querySelectorAll('input[name="client_type"]');
+        const companyGroup = document.getElementById('company-group');
+        const companyNameInput = document.getElementById('company_name');
+        const innInput = document.getElementById('inn');
+
+        roleRadios.forEach(radio => {
+            radio.addEventListener('change', () => {
+                if (radio.value === 'opt' && radio.checked) {
+                    companyGroup.style.display = 'grid';
+                    companyNameInput.setAttribute('required', 'required');
+                    innInput.setAttribute('required', 'required');
+                } else {
+                    companyGroup.style.display = 'none';
+                    companyNameInput.removeAttribute('required');
+                    innInput.removeAttribute('required');
+                    companyNameInput.value = '';
+                    innInput.value = '';
+                }
+            });
+        });
+    </script>
+    <script src="./cart.js"></script>
+
+</body>
+</html>

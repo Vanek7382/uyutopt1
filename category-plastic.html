@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пластиковые изделия — ТД «УютОпт»</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-left">
+                <span>г. Вологда</span>
+                <a href="tel:+79999999999" class="top-phone">8 (999) 999-99-99</a>
+            </div>
+            <div class="top-right">
+                <nav class="top-links">
+                    <a href="./index.html#about">О компании</a>
+                    <a href="./index.html#wholesale">Оптовикам</a>
+                    <a href="./index.html#contacts">Контакты</a>
+                </nav>
+                <div class="auth-links">
+                    <a href="./login.html" class="auth-btn">Вход</a>
+                    <span>/</span>
+                    <a href="./register.html" class="auth-btn">Регистрация</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="./index.html" class="logo">
+                <span class="logo-title">ТД <b>«УЮТОПТ»</b></span>
+                <span class="logo-sub">Оптовые поставки с 2012 года</span>
+            </a>
+
+            <div class="search-box">
+                <input type="text" placeholder="Поиск по каталогу (например: швабра, кастрюля)...">
+                <button type="button" class="btn btn-primary">Найти</button>
+            </div>
+
+            <div class="header-actions">
+                <a href="./register.html" class="action-btn">
+                    <img src="./images/icon-user.png" alt="Кабинет" class="action-icon-img">
+                    <span class="action-text">Кабинет</span>
+                </a>
+                <a href="./cart.html" class="action-btn cart-btn">
+                    <img src="./images/icon-cart.png" alt="Корзина" class="action-icon-img">
+                    <span class="action-text">Корзина</span>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumbs">
+            <a href="./index.html">Главная</a>
+            <span>/</span>
+            <span>Пластиковые изделия</span>
+        </nav>
+
+        <div class="category-layout">
+            <aside class="sidebar">
+                <div class="sidebar-title">Каталог товаров</div>
+                <ul class="category-list">
+                    <li><a href="./index.html">Главная / Популярное</a></li>
+                    <li><a href="./category-hoz.html">Хозтовары и уборка</a></li>
+                    <li><a href="./category-posuda.html">Посуда и кухня</a></li>
+                    <li><a href="./category-textile.html">Текстиль для дома</a></li>
+                    <li><a href="./category-garden.html">Дача, сад и огород</a></li>
+                    <li><a href="./category-chem.html">Бытовая химия</a></li>
+                    <li><a href="./category-plastic.html" class="active">Пластиковые изделия</a></li>
+                    <li><a href="./category-decor.html">Интерьер и декор</a></li>
+                    <li><a href="./category-season.html">Сезонные товары</a></li>
+                </ul>
+            </aside>
+
+            <section class="category-content">
+                <div class="category-header">
+                    <div>
+                        <h1>Пластиковые изделия</h1>
+                        <p class="category-count">Найдено товаров: <b>6</b></p>
+                    </div>
+                    <div class="sort-box">
+                        <label for="sort">Сортировка:</label>
+                        <select id="sort" class="sort-select">
+                            <option value="popular">По популярности</option>
+                            <option value="price_asc">Сначала дешевле</option>
+                            <option value="price_desc">Сначала дороже</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid category-products">
+                    <article class="product-card"
+                        data-art="Арт. 40991 • В наличии"
+                        data-title="Контейнер пищевой герметичный с клапаном 2 л"
+                        data-desc="Герметичный пищевой контейнер с четырьмя защёлками и паровым клапаном. Можно использовать в СВЧ-печи и морозильной камере."
+                        data-material="Пищевой полипропилен (без БФА)"
+                        data-size="21 × 15 × 9 см (2 л)"
+                        data-pack="В коробке: 30 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 30 шт.):"
+                        data-opt-price="180 руб."
+                        data-retail-price="320 руб.">
+                        <div class="product-img js-open-modal">
+                            <img src="./images/40991.png" alt="Контейнер пищевой герметичный с клапаном 2 л">
+                        </div>
+                        <div class="product-meta">Арт. 40991 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Контейнер пищевой герметичный с клапаном 2 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 30 шт.):</span>
+                                <strong>180 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>320 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 41018 • В наличии"
+                        data-title="Ящик для хранения с крышкой и ручками-зажимами 24 л"
+                        data-desc="Прозрачный штабелируемый ящик для одежды, игрушек и хозинвентаря. Боковые защёлки плотно фиксируют крышку при переноске."
+                        data-material="Полипропилен"
+                        data-size="40 × 30 × 24 см (24 л)"
+                        data-pack="В упаковке: 8 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 8 шт.):"
+                        data-opt-price="340 руб."
+                        data-retail-price="560 руб.">
+                        <span class="badge badge-orange card-badge">Хит</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/41018.png" alt="Ящик для хранения с крышкой и ручками-зажимами 24 л">
+                        </div>
+                        <div class="product-meta">Арт. 41018 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Ящик для хранения с крышкой и ручками-зажимами 24 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 8 шт.):</span>
+                                <strong>340 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>560 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 41045 • В наличии"
+                        data-title="Таз хозяйственный круглый усиленный 18 л"
+                        data-desc="Плотный таз с широкими бортами для стирки, уборки и дачных работ. Не трескается на холоде и держит форму с водой."
+                        data-material="Усиленный полипропилен"
+                        data-size="Диаметр 44 см, высота 20 см (18 л)"
+                        data-pack="В стопке: 15 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 15 шт.):"
+                        data-opt-price="195 руб."
+                        data-retail-price="330 руб.">
+                        <div class="product-img js-open-modal">
+                            <img src="./images/41045.png" alt="Таз хозяйственный круглый усиленный 18 л">
+                        </div>
+                        <div class="product-meta">Арт. 41045 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Таз хозяйственный круглый усиленный 18 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 15 шт.):</span>
+                                <strong>195 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>330 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 41072 • В наличии"
+                        data-title="Корзина для белья с крышкой «Ротанг» 45 л"
+                        data-desc="Вентилируемая корзина с фактурой плетения и откидной крышкой для ванной или прачечной. Легко моется и не боится сырости."
+                        data-material="Полипропилен"
+                        data-size="43 × 33 × 52 см (45 л)"
+                        data-pack="В коробке: 6 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 6 шт.):"
+                        data-opt-price="690 руб."
+                        data-retail-price="1 090 руб.">
+                        <span class="badge badge-orange card-badge">Хит</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/41072.png" alt="Корзина для белья с крышкой «Ротанг» 45 л">
+                        </div>
+                        <div class="product-meta">Арт. 41072 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Корзина для белья с крышкой «Ротанг» 45 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 6 шт.):</span>
+                                <strong>690 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>1 090 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 41104 • В наличии"
+                        data-title="Комод пластиковый 4-секционный универсальный"
+                        data-desc="Узкий комод на колёсиках для ванной, кухни, детской или прихожей. Собирается без инструмента за пару минут."
+                        data-material="Полипропилен"
+                        data-size="38 × 46 × 90 см (4 ящика)"
+                        data-pack="В коробке: 2 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 4 шт.):"
+                        data-opt-price="1 490 руб."
+                        data-retail-price="2 250 руб.">
+                        <span class="badge badge-red card-badge">Акция</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/41104.png" alt="Комод пластиковый 4-секционный универсальный">
+                        </div>
+                        <div class="product-meta">Арт. 41104 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Комод пластиковый 4-секционный универсальный</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 4 шт.):</span>
+                                <strong>1 490 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>2 250 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 41139 • В наличии"
+                        data-title="Ведро мусорное с плавающей крышкой 15 л"
+                        data-desc="Компактное ведро для кухни, санузла и офиса. Съёмная верхняя часть упрощает замену пакета и мойку."
+                        data-material="Полипропилен"
+                        data-size="29 × 22 × 41 см (15 л)"
+                        data-pack="В коробке: 10 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 10 шт.):"
+                        data-opt-price="290 руб."
+                        data-retail-price="480 руб.">
+                        <span class="badge badge-green card-badge">Новинка</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/41139.png" alt="Ведро мусорное с плавающей крышкой 15 л">
+                        </div>
+                        <div class="product-meta">Арт. 41139 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Ведро мусорное с плавающей крышкой 15 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 10 шт.):</span>
+                                <strong>290 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>480 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-logo">ТД «УЮТОПТ»</div>
+                <p>Многопрофильный оптово-розничный торговый дом. Поставки товаров народного потребления напрямую от производителей.</p>
+            </div>
+            <div>
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="./index.html#catalog">Популярные товары</a></li>
+                    <li><a href="./index.html#wholesale">Оптовым клиентам</a></li>
+                    <li><a href="./index.html#about">О торговом доме</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Телефон: <b>8 (999) 999-99-99</b></p>
+                <p>Почта: example@mail.ru</p>
+                <p>Адрес: г. Вологда</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Торговый дом «УютОпт». Все права защищены.</div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-window">
+            <button type="button" class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-img">
+                    <img src="" alt="" id="mImg">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-meta" id="mArt"></div>
+                    <h2 class="modal-title" id="mTitle"></h2>
+                    <p class="modal-desc" id="mDesc"></p>
+
+                    <div class="modal-specs">
+                        <div class="spec-row">
+                            <span>Материал / состав:</span>
+                            <strong id="mMaterial"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Размеры / объём:</span>
+                            <strong id="mSize"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Фасовка (упаковка):</span>
+                            <strong id="mPack"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Страна производства:</span>
+                            <strong id="mCountry"></strong>
+                        </div>
+                    </div>
+
+                    <div class="modal-prices">
+                        <div class="price-row opt">
+                            <span id="mOptLabel"></span>
+                            <strong id="mOptPrice"></strong>
+                        </div>
+                        <div class="price-row retail">
+                            <span>Розничная цена:</span>
+                            <span id="mRetailPrice"></span>
+                        </div>
+                    </div>
+
+                    <div class="modal-actions">
+                        <button type="button" class="btn btn-primary btn-full" id="modalAddCart">Добавить в корзину</button>
+                        <button type="button" class="btn btn-outline" id="modalCloseBtn">Закрыть</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('productModal');
+        const openTriggers = document.querySelectorAll('.js-open-modal');
+        const closeBtnTop = document.getElementById('modalClose');
+        const closeBtnBottom = document.getElementById('modalCloseBtn');
+
+        openTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const card = trigger.closest('.product-card');
+                const img = card.querySelector('.product-img img');
+
+                document.getElementById('mImg').src = img.getAttribute('src');
+                document.getElementById('mImg').alt = card.dataset.title;
+                document.getElementById('mArt').textContent = card.dataset.art;
+                document.getElementById('mTitle').textContent = card.dataset.title;
+                document.getElementById('mDesc').textContent = card.dataset.desc;
+                document.getElementById('mMaterial').textContent = card.dataset.material;
+                document.getElementById('mSize').textContent = card.dataset.size;
+                document.getElementById('mPack').textContent = card.dataset.pack;
+                document.getElementById('mCountry').textContent = card.dataset.country;
+                document.getElementById('mOptLabel').textContent = card.dataset.optLabel;
+                document.getElementById('mOptPrice').textContent = card.dataset.optPrice;
+                document.getElementById('mRetailPrice').textContent = card.dataset.retailPrice;
+
+                modal.classList.add('active');
+            });
+        });
+
+        function closeModal() {
+            modal.classList.remove('active');
+        }
+
+        closeBtnTop.addEventListener('click', closeModal);
+        closeBtnBottom.addEventListener('click', closeModal);
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
+                closeModal();
+            }
+        });
+    </script>
+    <script src="./cart.js"></script>
+</body>
+</html>

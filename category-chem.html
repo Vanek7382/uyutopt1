@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бытовая химия — ТД «УютОпт»</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-left">
+                <span>г. Вологда</span>
+                <a href="tel:+79999999999" class="top-phone">8 (999) 999-99-99</a>
+            </div>
+            <div class="top-right">
+                <nav class="top-links">
+                    <a href="./index.html#about">О компании</a>
+                    <a href="./index.html#wholesale">Оптовикам</a>
+                    <a href="./index.html#contacts">Контакты</a>
+                </nav>
+                <div class="auth-links">
+                    <a href="./login.html" class="auth-btn">Вход</a>
+                    <span>/</span>
+                    <a href="./register.html" class="auth-btn">Регистрация</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="./index.html" class="logo">
+                <span class="logo-title">ТД <b>«УЮТОПТ»</b></span>
+                <span class="logo-sub">Оптовые поставки с 2012 года</span>
+            </a>
+
+            <div class="search-box">
+                <input type="text" placeholder="Поиск по каталогу (например: швабра, кастрюля)...">
+                <button type="button" class="btn btn-primary">Найти</button>
+            </div>
+
+            <div class="header-actions">
+                <a href="./register.html" class="action-btn">
+                    <img src="./images/icon-user.png" alt="Кабинет" class="action-icon-img">
+                    <span class="action-text">Кабинет</span>
+                </a>
+                <a href="./cart.html" class="action-btn cart-btn">
+                    <img src="./images/icon-cart.png" alt="Корзина" class="action-icon-img">
+                    <span class="action-text">Корзина</span>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumbs">
+            <a href="./index.html">Главная</a>
+            <span>/</span>
+            <span>Бытовая химия</span>
+        </nav>
+
+        <div class="category-layout">
+            <aside class="sidebar">
+                <div class="sidebar-title">Каталог товаров</div>
+                <ul class="category-list">
+                    <li><a href="./index.html">Главная / Популярное</a></li>
+                    <li><a href="./category-hoz.html">Хозтовары и уборка</a></li>
+                    <li><a href="./category-posuda.html">Посуда и кухня</a></li>
+                    <li><a href="./category-textile.html">Текстиль для дома</a></li>
+                    <li><a href="./category-garden.html">Дача, сад и огород</a></li>
+                    <li><a href="./category-chem.html" class="active">Бытовая химия</a></li>
+                    <li><a href="./category-plastic.html">Пластиковые изделия</a></li>
+                    <li><a href="./category-decor.html">Интерьер и декор</a></li>
+                    <li><a href="./category-season.html">Сезонные товары</a></li>
+                </ul>
+            </aside>
+
+            <section class="category-content">
+                <div class="category-header">
+                    <div>
+                        <h1>Бытовая химия</h1>
+                        <p class="category-count">Найдено товаров: <b>6</b></p>
+                    </div>
+                    <div class="sort-box">
+                        <label for="sort">Сортировка:</label>
+                        <select id="sort" class="sort-select">
+                            <option value="popular">По популярности</option>
+                            <option value="price_asc">Сначала дешевле</option>
+                            <option value="price_desc">Сначала дороже</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid category-products">
+                    <article class="product-card"
+                        data-art="Арт. 60105 • В наличии"
+                        data-title="Гель для стирки цветного белья концентрат 3 л"
+                        data-desc="Густой концентрированный гель для автоматической и ручной стирки. Бережно отстирывает загрязнения при температуре от 30 °C и сохраняет яркость тканей."
+                        data-material="АПАВ 5–15%, НПАВ < 5%, энзимы, отдушка"
+                        data-size="Объём 3 л (до 60 стирок)"
+                        data-pack="В коробке: 4 канистры"
+                        data-country="Россия"
+                        data-opt-label="Опт (от 8 шт.):"
+                        data-opt-price="390 руб."
+                        data-retail-price="620 руб.">
+                        <span class="badge badge-orange card-badge">Хит</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/60105.png" alt="Гель для стирки цветного белья 3 л">
+                        </div>
+                        <div class="product-meta">Арт. 60105 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Гель для стирки цветного белья концентрат 3 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 8 шт.):</span>
+                                <strong>390 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>620 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 60132 • В наличии"
+                        data-title="Средство для мытья посуды «Лимон и мята» 1 л"
+                        data-desc="Экономичное моющее средство с густой пеной. Полностью смывается водой и эффективно расщепляет жир даже в холодной воде."
+                        data-material="Вода очищенная, АПАВ, глицерин, экстракт мяты"
+                        data-size="Объём 1000 мл, флакон с дозатором"
+                        data-pack="В коробке: 12 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 12 шт.):"
+                        data-opt-price="115 руб."
+                        data-retail-price="190 руб.">
+                        <span class="badge badge-red card-badge">Акция</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/60132.png" alt="Средство для мытья посуды 1 л">
+                        </div>
+                        <div class="product-meta">Арт. 60132 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Средство для мытья посуды «Лимон и мята» 1 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 12 шт.):</span>
+                                <strong>115 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>190 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 60168 • В наличии"
+                        data-title="Средство чистящее для сантехники и труб гель 1 л"
+                        data-desc="Густой дезинфицирующий гель для чистки раковин, ванн, унитазов и устранения засоров. Удаляет известковый налёт, ржавчину и неприятные запахи."
+                        data-material="Гипохлорит натрия 5–15%, ПАВ, загуститель"
+                        data-size="Объём 1 л, изогнутый носик"
+                        data-pack="В коробке: 12 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 12 шт.):"
+                        data-opt-price="135 руб."
+                        data-retail-price="220 руб.">
+                        <div class="product-img js-open-modal">
+                            <img src="./images/60168.png" alt="Средство чистящее для сантехники 1 л">
+                        </div>
+                        <div class="product-meta">Арт. 60168 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Средство чистящее для сантехники и труб гель 1 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 12 шт.):</span>
+                                <strong>135 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>220 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 60194 • В наличии"
+                        data-title="Стиральный порошок универсальный автомат 6 кг"
+                        data-desc="Порошок с активным кислородом для белого и цветного белья. Защищает нагревательный элемент стиральной машины от образования накипи."
+                        data-material="Карбонат натрия, кислородный отбеливатель, ПАВ, энзимы"
+                        data-size="Вес 6 кг (полиэтиленовый пакет с ручкой)"
+                        data-pack="В мешке: 3 упаковки"
+                        data-country="Россия"
+                        data-opt-label="Опт (от 6 уп.):"
+                        data-opt-price="640 руб."
+                        data-retail-price="950 руб.">
+                        <span class="badge badge-orange card-badge">Хит</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/60194.png" alt="Стиральный порошок автомат 6 кг">
+                        </div>
+                        <div class="product-meta">Арт. 60194 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Стиральный порошок универсальный автомат 6 кг</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 6 уп.):</span>
+                                <strong>640 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>950 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 60221 • В наличии"
+                        data-title="Спрей для мытья стёкол и зеркал с нашатырным спиртом 500 мл"
+                        data-desc="Очиститель с распылителем для окон, зеркал, витрин и глянцевых поверхностей. Быстро испаряется, не оставляя разводов и радужной плёнки."
+                        data-material="Вода, изопропиловый спирт, аммиак водный, НПАВ"
+                        data-size="Объём 500 мл, триггер-распылитель"
+                        data-pack="В коробке: 15 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 15 шт.):"
+                        data-opt-price="98 руб."
+                        data-retail-price="165 руб.">
+                        <span class="badge badge-green card-badge">Новинка</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/60221.png" alt="Спрей для мытья стёкол 500 мл">
+                        </div>
+                        <div class="product-meta">Арт. 60221 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Спрей для мытья стёкол и зеркал с нашатырным спиртом 500 мл</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 15 шт.):</span>
+                                <strong>98 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>165 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 60259 • В наличии"
+                        data-title="Жидкое крем-мыло антибактериальное канистра 5 л"
+                        data-desc="Экономичная канистра мягкого жидкого мыла для диспенсеров в офисах, кафе, магазинах и дома. Не сушит кожу рук при частом использовании."
+                        data-material="Вода, лауретсульфат натрия, глицерин, экстракт алоэ"
+                        data-size="Объём 5 л (ПЭТ-канистра)"
+                        data-pack="В коробке: 4 канистры"
+                        data-country="Россия"
+                        data-opt-label="Опт (от 8 кан.):"
+                        data-opt-price="260 руб."
+                        data-retail-price="420 руб.">
+                        <div class="product-img js-open-modal">
+                            <img src="./images/60259.png" alt="Жидкое крем-мыло 5 л">
+                        </div>
+                        <div class="product-meta">Арт. 60259 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Жидкое крем-мыло антибактериальное канистра 5 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 8 кан.):</span>
+                                <strong>260 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>420 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-logo">ТД «УЮТОПТ»</div>
+                <p>Многопрофильный оптово-розничный торговый дом. Поставки товаров народного потребления напрямую от производителей.</p>
+            </div>
+            <div>
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="./index.html#catalog">Популярные товары</a></li>
+                    <li><a href="./index.html#wholesale">Оптовым клиентам</a></li>
+                    <li><a href="./index.html#about">О торговом доме</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Телефон: <b>8 (999) 999-99-99</b></p>
+                <p>Почта: example@mail.ru</p>
+                <p>Адрес: г. Вологда</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Торговый дом «УютОпт». Все права защищены.</div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-window">
+            <button type="button" class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-img">
+                    <img src="" alt="" id="mImg">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-meta" id="mArt"></div>
+                    <h2 class="modal-title" id="mTitle"></h2>
+                    <p class="modal-desc" id="mDesc"></p>
+
+                    <div class="modal-specs">
+                        <div class="spec-row">
+                            <span>Материал / состав:</span>
+                            <strong id="mMaterial"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Размеры / объём:</span>
+                            <strong id="mSize"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Фасовка (упаковка):</span>
+                            <strong id="mPack"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Страна производства:</span>
+                            <strong id="mCountry"></strong>
+                        </div>
+                    </div>
+
+                    <div class="modal-prices">
+                        <div class="price-row opt">
+                            <span id="mOptLabel"></span>
+                            <strong id="mOptPrice"></strong>
+                        </div>
+                        <div class="price-row retail">
+                            <span>Розничная цена:</span>
+                            <span id="mRetailPrice"></span>
+                        </div>
+                    </div>
+
+                    <div class="modal-actions">
+                        <button type="button" class="btn btn-primary btn-full" id="modalAddCart">Добавить в корзину</button>
+                        <button type="button" class="btn btn-outline" id="modalCloseBtn">Закрыть</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('productModal');
+        const openTriggers = document.querySelectorAll('.js-open-modal');
+        const closeBtnTop = document.getElementById('modalClose');
+        const closeBtnBottom = document.getElementById('modalCloseBtn');
+
+        openTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const card = trigger.closest('.product-card');
+                const img = card.querySelector('.product-img img');
+
+                document.getElementById('mImg').src = img.getAttribute('src');
+                document.getElementById('mImg').alt = card.dataset.title;
+                document.getElementById('mArt').textContent = card.dataset.art;
+                document.getElementById('mTitle').textContent = card.dataset.title;
+                document.getElementById('mDesc').textContent = card.dataset.desc;
+                document.getElementById('mMaterial').textContent = card.dataset.material;
+                document.getElementById('mSize').textContent = card.dataset.size;
+                document.getElementById('mPack').textContent = card.dataset.pack;
+                document.getElementById('mCountry').textContent = card.dataset.country;
+                document.getElementById('mOptLabel').textContent = card.dataset.optLabel;
+                document.getElementById('mOptPrice').textContent = card.dataset.optPrice;
+                document.getElementById('mRetailPrice').textContent = card.dataset.retailPrice;
+
+                modal.classList.add('active');
+            });
+        });
+
+        function closeModal() {
+            modal.classList.remove('active');
+        }
+
+        closeBtnTop.addEventListener('click', closeModal);
+        closeBtnBottom.addEventListener('click', closeModal);
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
+                closeModal();
+            }
+        });
+    </script>
+    <script src="./cart.js"></script>
+</body>
+</html>

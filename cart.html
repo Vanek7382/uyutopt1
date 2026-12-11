@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — ТД «УютОпт»</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-left">
+                <span>г. Вологда</span>
+                <a href="tel:+79999999999" class="top-phone">8 (999) 999-99-99</a>
+            </div>
+            <div class="top-right">
+                <nav class="top-links">
+                    <a href="./index.html#about">О компании</a>
+                    <a href="./index.html#wholesale">Оптовикам</a>
+                    <a href="./index.html#contacts">Контакты</a>
+                </nav>
+                <div class="auth-links">
+                    <a href="./login.html" class="auth-btn">Вход</a>
+                    <span>/</span>
+                    <a href="./register.html" class="auth-btn">Регистрация</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="./index.html" class="logo">
+                <span class="logo-title">ТД <b>«УЮТОПТ»</b></span>
+                <span class="logo-sub">Оптовые поставки с 2012 года</span>
+            </a>
+
+            <div class="search-box">
+                <input type="text" placeholder="Поиск по каталогу (например: швабра, кастрюля)...">
+                <button type="button" class="btn btn-primary">Найти</button>
+            </div>
+
+            <div class="header-actions">
+                <a href="./profile.html" class="action-btn">
+                    <img src="./images/icon-user.png" alt="Кабинет" class="action-icon-img">
+                    <span class="action-text">Кабинет</span>
+                </a>
+                <a href="./cart.html" class="action-btn cart-btn">
+                    <img src="./images/icon-cart.png" alt="Корзина" class="action-icon-img">
+                    <span class="action-text">Корзина</span>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumbs">
+            <a href="./index.html">Главная</a>
+            <span>/</span>
+            <span>Корзина</span>
+        </nav>
+
+        <div class="page-title-row">
+            <h1>Корзина товаров</h1>
+            <a href="./category-hoz.html" class="btn btn-outline">← Продолжить покупки</a>
+        </div>
+
+        <div class="cart-layout">
+            <div>
+                <div class="cart-card">
+                    <div class="cart-mode-bar">
+                        <div class="mode-switch">
+                            <button type="button" class="mode-btn active" data-account="retail">Частное лицо</button>
+                            <button type="button" class="mode-btn" data-account="opt">Юрлицо / ИП</button>
+                        </div>
+                        <span class="status-pill" id="priceStatusPill">Розничный прайс</span>
+                    </div>
+
+                    <div id="cartItemsList"></div>
+                </div>
+
+                <div class="cart-card">
+                    <h2>Оформление заказа</h2>
+
+                    <div class="customer-badge-box">
+                        <div>
+                            <strong id="customerNameDisplay">Иванов Иван Иванович</strong>
+                            <span id="customerMetaDisplay">Частное лицо • 8 (999) 999-99-99 • example@mail.ru</span>
+                        </div>
+                        <a href="./profile.html">Изменить в кабинете</a>
+                    </div>
+
+                    <form action="./profile.html" method="POST" class="order-form" id="checkoutForm">
+                        <div class="form-group">
+                            <label class="form-label">Способ получения</label>
+                            <div class="role-selector">
+                                <label class="role-option">
+                                    <input type="radio" name="delivery" value="pickup" checked>
+                                    <span>Самовывоз (г. Вологда, Окружное ш., 15)</span>
+                                </label>
+                                <label class="role-option">
+                                    <input type="radio" name="delivery" value="courier">
+                                    <span>Доставка автопарком ТД «УютОпт»</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group" id="addressGroup" style="display: none;">
+                            <label for="delivery_address" class="form-label">Адрес доставки *</label>
+                            <input type="text" id="delivery_address" name="delivery_address" placeholder="г. Вологда, ул. Ленинградская, д. 45, кв. 12">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Способ оплаты</label>
+                            <div class="role-selector">
+                                <label class="role-option">
+                                    <input type="radio" name="payment" value="card" checked>
+                                    <span>Картой или наличными при получении</span>
+                                </label>
+                                <label class="role-option">
+                                    <input type="radio" name="payment" value="invoice">
+                                    <span>Безналичный расчёт (счёт с НДС)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="comment" class="form-label">Комментарий к заказу</label>
+                            <textarea id="comment" name="comment" rows="2" placeholder="Пожелания по времени отгрузки, номер подъезда или контакт на складе..."></textarea>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <aside class="cart-summary">
+                <h3>Ваш заказ</h3>
+                <div class="summary-row">
+                    <span>Действующий прайс:</span>
+                    <strong id="summaryType">Розничный</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Товаров в корзине:</span>
+                    <strong id="summaryCount">0 шт.</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Доставка:</span>
+                    <strong id="summaryDelivery">Самовывоз (бесплатно)</strong>
+                </div>
+
+                <div class="opt-notice" id="optNotice"></div>
+
+                <div class="summary-total">
+                    <span>Итого к оплате:</span>
+                    <span id="summaryTotal">0 руб.</span>
+                </div>
+
+                <button type="submit" form="checkoutForm" class="btn btn-primary btn-full btn-lg">Оформить заказ</button>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-logo">ТД «УЮТОПТ»</div>
+                <p>Многопрофильный оптово-розничный торговый дом. Поставки товаров народного потребления напрямую от производителей.</p>
+            </div>
+            <div>
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="./index.html#catalog">Популярные товары</a></li>
+                    <li><a href="./index.html#wholesale">Оптовым клиентам</a></li>
+                    <li><a href="./index.html#about">О торговом доме</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Телефон: <b>8 (999) 999-99-99</b></p>
+                <p>Почта: example@mail.ru</p>
+                <p>Адрес: г. Вологда</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Торговый дом «УютОпт». Все права защищены.</div>
+        </div>
+    </footer>
+
+    <script src="./cart.js"></script>
+    <script>
+        let accountType = 'retail';
+
+        function renderCart() {
+            const cart = getCart();
+            const listEl = document.getElementById('cartItemsList');
+            const statusPill = document.getElementById('priceStatusPill');
+            const optNotice = document.getElementById('optNotice');
+
+            if (cart.length === 0) {
+                listEl.innerHTML = `
+                    <div class="cart-empty">
+                        <h3>Ваша корзина пока пуста</h3>
+                        <p>Перейдите в каталог, выберите нужные товары и нажмите «В корзину».</p>
+                        <a href="./category-hoz.html" class="btn btn-primary">Перейти в каталог</a>
+                    </div>
+                `;
+                document.getElementById('summaryCount').textContent = '0 шт.';
+                document.getElementById('summaryTotal').textContent = '0 руб.';
+                document.getElementById('summaryType').textContent = 'Розничный';
+                statusPill.textContent = 'Розничный прайс';
+                statusPill.classList.remove('opt-active');
+                optNotice.style.display = 'none';
+                return;
+            }
+
+            const retailTotal = cart.reduce((sum, item) => sum + item.retail * item.qty, 0);
+            const isOptApplied = (retailTotal >= 10000);
+
+            let html = '';
+            let totalSum = 0;
+            let totalQty = 0;
+
+            cart.forEach((item, index) => {
+                const price = isOptApplied ? item.opt : item.retail;
+                const rowSum = price * item.qty;
+                totalSum += rowSum;
+                totalQty += item.qty;
+
+                html += `
+                    <div class="cart-item" data-index="${index}">
+                        <div class="cart-item-img">
+                            <img src="${item.img}" alt="${item.title}">
+                        </div>
+                        <div>
+                            <div class="cart-item-meta">${item.art}</div>
+                            <div class="cart-item-title">${item.title}</div>
+                            <div class="cart-item-unit">Цена за шт.: <b>${formatPrice(price)}</b> руб.</div>
+                        </div>
+                        <div class="qty-control">
+                            <button type="button" class="qty-btn js-minus">−</button>
+                            <span class="qty-val">${item.qty}</span>
+                            <button type="button" class="qty-btn js-plus">+</button>
+                        </div>
+                        <div class="cart-item-sum">${formatPrice(rowSum)} руб.</div>
+                        <button type="button" class="cart-remove js-remove" title="Удалить">&times;</button>
+                    </div>
+                `;
+            });
+
+            listEl.innerHTML = html;
+            document.getElementById('summaryCount').textContent = totalQty + ' шт.';
+            document.getElementById('summaryTotal').textContent = formatPrice(totalSum) + ' руб.';
+
+            if (isOptApplied) {
+                document.getElementById('summaryType').textContent = 'Оптовый (от 10 000 руб.)';
+                statusPill.textContent = 'Оптовый прайс применён';
+                statusPill.classList.add('opt-active');
+                optNotice.style.display = 'none';
+            } else {
+                const diff = 10000 - retailTotal;
+                document.getElementById('summaryType').textContent = 'Розничный';
+                statusPill.textContent = 'Розничный прайс';
+                statusPill.classList.remove('opt-active');
+                optNotice.textContent = 'Для оптовых цен добавьте товаров ещё на ' + formatPrice(diff) + ' руб. (опт действует от 10 000 руб.).';
+                optNotice.style.display = 'block';
+            }
+        }
+
+        document.querySelectorAll('.mode-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                accountType = btn.dataset.account;
+
+                const invoiceRadio = document.querySelector('input[name="payment"][value="invoice"]');
+                const cardRadio = document.querySelector('input[name="payment"][value="card"]');
+
+                if (accountType === 'opt') {
+                    document.getElementById('customerNameDisplay').textContent = 'ООО «СтройМаркет» (Иванов И. И.)';
+                    document.getElementById('customerMetaDisplay').textContent = 'ИНН 3525000000 • 8 (999) 999-99-99 • example@mail.ru';
+                    invoiceRadio.disabled = false;
+                } else {
+                    document.getElementById('customerNameDisplay').textContent = 'Иванов Иван Иванович';
+                    document.getElementById('customerMetaDisplay').textContent = 'Частное лицо • 8 (999) 999-99-99 • example@mail.ru';
+                    invoiceRadio.disabled = true;
+                    cardRadio.checked = true;
+                }
+                renderCart();
+            });
+        });
+
+        document.querySelectorAll('input[name="delivery"]').forEach(radio => {
+            radio.addEventListener('change', () => {
+                const addrGroup = document.getElementById('addressGroup');
+                const addrInput = document.getElementById('delivery_address');
+                const sumDelivery = document.getElementById('summaryDelivery');
+
+                if (radio.value === 'courier' && radio.checked) {
+                    addrGroup.style.display = 'block';
+                    addrInput.setAttribute('required', 'required');
+                    sumDelivery.textContent = 'Автопарк ТД (по тарифу)';
+                } else {
+                    addrGroup.style.display = 'none';
+                    addrInput.removeAttribute('required');
+                    sumDelivery.textContent = 'Самовывоз (бесплатно)';
+                }
+            });
+        });
+
+        document.getElementById('cartItemsList').addEventListener('click', (e) => {
+            const row = e.target.closest('.cart-item');
+            if (!row) return;
+
+            const index = Number(row.dataset.index);
+            const cart = getCart();
+
+            if (e.target.classList.contains('js-plus')) {
+                cart[index].qty += 1;
+                saveCart(cart);
+                renderCart();
+            } else if (e.target.classList.contains('js-minus')) {
+                if (cart[index].qty > 1) {
+                    cart[index].qty -= 1;
+                } else {
+                    cart.splice(index, 1);
+                }
+                saveCart(cart);
+                renderCart();
+            } else if (e.target.classList.contains('js-remove')) {
+                cart.splice(index, 1);
+                saveCart(cart);
+                renderCart();
+            }
+        });
+
+        document.querySelector('input[name="payment"][value="invoice"]').disabled = true;
+        renderCart();
+    </script>
+
+</body>
+</html>

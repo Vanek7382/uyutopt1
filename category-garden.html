@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дача, сад и огород — ТД «УютОпт»</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-left">
+                <span>г. Вологда</span>
+                <a href="tel:+79999999999" class="top-phone">8 (999) 999-99-99</a>
+            </div>
+            <div class="top-right">
+                <nav class="top-links">
+                    <a href="./index.html#about">О компании</a>
+                    <a href="./index.html#wholesale">Оптовикам</a>
+                    <a href="./index.html#contacts">Контакты</a>
+                </nav>
+                <div class="auth-links">
+                    <a href="./login.html" class="auth-btn">Вход</a>
+                    <span>/</span>
+                    <a href="./register.html" class="auth-btn">Регистрация</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="./index.html" class="logo">
+                <span class="logo-title">ТД <b>«УЮТОПТ»</b></span>
+                <span class="logo-sub">Оптовые поставки с 2012 года</span>
+            </a>
+
+            <div class="search-box">
+                <input type="text" placeholder="Поиск по каталогу (например: швабра, кастрюля)...">
+                <button type="button" class="btn btn-primary">Найти</button>
+            </div>
+
+            <div class="header-actions">
+                <a href="./register.html" class="action-btn">
+                    <img src="./images/icon-user.png" alt="Кабинет" class="action-icon-img">
+                    <span class="action-text">Кабинет</span>
+                </a>
+                <a href="./cart.html" class="action-btn cart-btn">
+                    <img src="./images/icon-cart.png" alt="Корзина" class="action-icon-img">
+                    <span class="action-text">Корзина</span>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumbs">
+            <a href="./index.html">Главная</a>
+            <span>/</span>
+            <span>Дача, сад и огород</span>
+        </nav>
+
+        <div class="category-layout">
+            <aside class="sidebar">
+                <div class="sidebar-title">Каталог товаров</div>
+                <ul class="category-list">
+                    <li><a href="./index.html">Главная / Популярное</a></li>
+                    <li><a href="./category-hoz.html">Хозтовары и уборка</a></li>
+                    <li><a href="./category-posuda.html">Посуда и кухня</a></li>
+                    <li><a href="./category-textile.html">Текстиль для дома</a></li>
+                    <li><a href="./category-garden.html" class="active">Дача, сад и огород</a></li>
+                    <li><a href="./category-chem.html">Бытовая химия</a></li>
+                    <li><a href="./category-plastic.html">Пластиковые изделия</a></li>
+                    <li><a href="./category-decor.html">Интерьер и декор</a></li>
+                    <li><a href="./category-season.html">Сезонные товары</a></li>
+                </ul>
+            </aside>
+
+            <section class="category-content">
+                <div class="category-header">
+                    <div>
+                        <h1>Дача, сад и огород</h1>
+                        <p class="category-count">Найдено товаров: <b>6</b></p>
+                    </div>
+                    <div class="sort-box">
+                        <label for="sort">Сортировка:</label>
+                        <select id="sort" class="sort-select">
+                            <option value="popular">По популярности</option>
+                            <option value="price_asc">Сначала дешевле</option>
+                            <option value="price_desc">Сначала дороже</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid category-products">
+                    <article class="product-card"
+                        data-art="Арт. 50112 • В наличии"
+                        data-title="Шланг поливочный армированный 3-слойный 25 м"
+                        data-desc="Гибкий шланг с нитяным армированием для полива грядок, теплиц и газона. Не заламывается и держит рабочее давление."
+                        data-material="ПВХ 3 слоя, полиэфирная оплётка"
+                        data-size="Длина 25 м, диаметр 3/4 дюйма"
+                        data-pack="В связке: 5 бухт"
+                        data-country="Россия"
+                        data-opt-label="Опт (от 5 бухт):"
+                        data-opt-price="890 руб."
+                        data-retail-price="1 390 руб.">
+                        <span class="badge badge-orange card-badge">Хит</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/50112.png" alt="Шланг поливочный армированный 3-слойный 25 м">
+                        </div>
+                        <div class="product-meta">Арт. 50112 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Шланг поливочный армированный 3-слойный 25 м</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 5 бухт):</span>
+                                <strong>890 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>1 390 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 50139 • В наличии"
+                        data-title="Опрыскиватель садовый помповый 5 л"
+                        data-desc="Плечевой опрыскиватель для подкормки и защиты растений. Регулируемое сопло переключается от мелкого тумана до струи."
+                        data-material="Полипропилен, латунная трубка, ПВХ-шланг"
+                        data-size="Объём бака 5 л, штанга 55 см"
+                        data-pack="В коробке: 6 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 6 шт.):"
+                        data-opt-price="760 руб."
+                        data-retail-price="1 190 руб.">
+                        <div class="product-img js-open-modal">
+                            <img src="./images/50139.png" alt="Опрыскиватель садовый помповый 5 л">
+                        </div>
+                        <div class="product-meta">Арт. 50139 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Опрыскиватель садовый помповый 5 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 6 шт.):</span>
+                                <strong>760 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>1 190 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 50164 • В наличии"
+                        data-title="Лейка садовая пластиковая с рассеивателем 10 л"
+                        data-desc="Лёгкая лейка с длинным носиком и съёмной насадкой-рассеивателем. Удобно поливать рассаду и кустарники без размыва грунта."
+                        data-material="Ударопрочный полиэтилен"
+                        data-size="Объём 10 л"
+                        data-pack="В упаковке: 10 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 10 шт.):"
+                        data-opt-price="210 руб."
+                        data-retail-price="350 руб.">
+                        <div class="product-img js-open-modal">
+                            <img src="./images/50164.png" alt="Лейка садовая пластиковая с рассеивателем 10 л">
+                        </div>
+                        <div class="product-meta">Арт. 50164 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Лейка садовая пластиковая с рассеивателем 10 л</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 10 шт.):</span>
+                                <strong>210 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>350 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 50198 • В наличии"
+                        data-title="Секатор садовый плоскостной с храповым механизмом"
+                        data-desc="Режет сухие и живые ветки в несколько нажатий без лишнего усилия. Тефлоновое покрытие снижает налипание сока."
+                        data-material="Закалённая сталь с тефлоновым покрытием, пластик"
+                        data-size="Длина 20 см, рез до 22 мм"
+                        data-pack="В коробке: 12 шт."
+                        data-country="Россия"
+                        data-opt-label="Опт (от 12 шт.):"
+                        data-opt-price="380 руб."
+                        data-retail-price="620 руб.">
+                        <span class="badge badge-orange card-badge">Хит</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/50198.png" alt="Секатор садовый плоскостной с храповым механизмом">
+                        </div>
+                        <div class="product-meta">Арт. 50198 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Секатор садовый плоскостной с храповым механизмом</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 12 шт.):</span>
+                                <strong>380 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>620 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 50225 • В наличии"
+                        data-title="Укрывной материал спанбонд белый 60 г/м²"
+                        data-desc="Дышащее нетканое полотно для парников и защиты посадок от заморозков. Пропускает воду и свет, стабилизировано к УФ."
+                        data-material="Полипропиленовое нетканое полотно, 60 г/м²"
+                        data-size="Ширина 3,2 м, длина 10 м"
+                        data-pack="В мешке: 10 упаковок"
+                        data-country="Россия"
+                        data-opt-label="Опт (от 10 уп.):"
+                        data-opt-price="440 руб."
+                        data-retail-price="690 руб.">
+                        <span class="badge badge-red card-badge">Акция</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/50225.png" alt="Укрывной материал спанбонд белый 60 г/м²">
+                        </div>
+                        <div class="product-meta">Арт. 50225 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Укрывной материал спанбонд белый 60 г/м²</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 10 уп.):</span>
+                                <strong>440 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>690 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-art="Арт. 50257 • В наличии"
+                        data-title="Набор садового инструмента для рассады, 3 предмета"
+                        data-desc="Совок, рыхлитель и посадочная вилка для теплиц, клумб и балконных ящиков. Рабочая часть не гнётся на плотной почве."
+                        data-material="Углеродистая сталь с покрытием, пластик"
+                        data-size="Длина 26–29 см (3 предмета)"
+                        data-pack="В коробке: 16 наборов"
+                        data-country="Россия"
+                        data-opt-label="Опт (от 16 наб.):"
+                        data-opt-price="260 руб."
+                        data-retail-price="440 руб.">
+                        <span class="badge badge-green card-badge">Новинка</span>
+                        <div class="product-img js-open-modal">
+                            <img src="./images/50257.png" alt="Набор садового инструмента для рассады, 3 предмета">
+                        </div>
+                        <div class="product-meta">Арт. 50257 • В наличии</div>
+                        <h3 class="product-name js-open-modal">Набор садового инструмента для рассады, 3 предмета</h3>
+                        <div class="price-box">
+                            <div class="price-row opt">
+                                <span>Опт (от 16 наб.):</span>
+                                <strong>260 руб.</strong>
+                            </div>
+                            <div class="price-row retail">
+                                <span>Розница:</span>
+                                <span>440 руб.</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn btn-info js-open-modal">Подробнее</button>
+                            <button type="button" class="btn btn-primary btn-full js-add-cart">В корзину</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-logo">ТД «УЮТОПТ»</div>
+                <p>Многопрофильный оптово-розничный торговый дом. Поставки товаров народного потребления напрямую от производителей.</p>
+            </div>
+            <div>
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="./index.html#catalog">Популярные товары</a></li>
+                    <li><a href="./index.html#wholesale">Оптовым клиентам</a></li>
+                    <li><a href="./index.html#about">О торговом доме</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Телефон: <b>8 (999) 999-99-99</b></p>
+                <p>Почта: example@mail.ru</p>
+                <p>Адрес: г. Вологда</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Торговый дом «УютОпт». Все права защищены.</div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-window">
+            <button type="button" class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-img">
+                    <img src="" alt="" id="mImg">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-meta" id="mArt"></div>
+                    <h2 class="modal-title" id="mTitle"></h2>
+                    <p class="modal-desc" id="mDesc"></p>
+
+                    <div class="modal-specs">
+                        <div class="spec-row">
+                            <span>Материал / состав:</span>
+                            <strong id="mMaterial"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Размеры / объём:</span>
+                            <strong id="mSize"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Фасовка (упаковка):</span>
+                            <strong id="mPack"></strong>
+                        </div>
+                        <div class="spec-row">
+                            <span>Страна производства:</span>
+                            <strong id="mCountry"></strong>
+                        </div>
+                    </div>
+
+                    <div class="modal-prices">
+                        <div class="price-row opt">
+                            <span id="mOptLabel"></span>
+                            <strong id="mOptPrice"></strong>
+                        </div>
+                        <div class="price-row retail">
+                            <span>Розничная цена:</span>
+                            <span id="mRetailPrice"></span>
+                        </div>
+                    </div>
+
+                    <div class="modal-actions">
+                        <button type="button" class="btn btn-primary btn-full" id="modalAddCart">Добавить в корзину</button>
+                        <button type="button" class="btn btn-outline" id="modalCloseBtn">Закрыть</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('productModal');
+        const openTriggers = document.querySelectorAll('.js-open-modal');
+        const closeBtnTop = document.getElementById('modalClose');
+        const closeBtnBottom = document.getElementById('modalCloseBtn');
+
+        openTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const card = trigger.closest('.product-card');
+                const img = card.querySelector('.product-img img');
+
+                document.getElementById('mImg').src = img.getAttribute('src');
+                document.getElementById('mImg').alt = card.dataset.title;
+                document.getElementById('mArt').textContent = card.dataset.art;
+                document.getElementById('mTitle').textContent = card.dataset.title;
+                document.getElementById('mDesc').textContent = card.dataset.desc;
+                document.getElementById('mMaterial').textContent = card.dataset.material;
+                document.getElementById('mSize').textContent = card.dataset.size;
+                document.getElementById('mPack').textContent = card.dataset.pack;
+                document.getElementById('mCountry').textContent = card.dataset.country;
+                document.getElementById('mOptLabel').textContent = card.dataset.optLabel;
+                document.getElementById('mOptPrice').textContent = card.dataset.optPrice;
+                document.getElementById('mRetailPrice').textContent = card.dataset.retailPrice;
+
+                modal.classList.add('active');
+            });
+        });
+
+        function closeModal() {
+            modal.classList.remove('active');
+        }
+
+        closeBtnTop.addEventListener('click', closeModal);
+        closeBtnBottom.addEventListener('click', closeModal);
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
+                closeModal();
+            }
+        });
+    </script>
+    <script src="./cart.js"></script>
+</body>
+</html>

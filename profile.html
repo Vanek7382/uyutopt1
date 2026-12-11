@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет — ТД «УютОпт»</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-left">
+                <span>г. Вологда</span>
+                <a href="tel:+79999999999" class="top-phone">8 (999) 999-99-99</a>
+            </div>
+            <div class="top-right">
+                <nav class="top-links">
+                    <a href="./index.html#about">О компании</a>
+                    <a href="./index.html#wholesale">Оптовикам</a>
+                    <a href="./index.html#contacts">Контакты</a>
+                </nav>
+                <div class="auth-links">
+                    <a href="./profile.html" class="auth-btn" style="color: var(--primary);">Иванов И. И.</a>
+                    <span>/</span>
+                    <a href="./index.html" class="auth-btn">Выйти</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="./index.html" class="logo">
+                <span class="logo-title">ТД <b>«УЮТОПТ»</b></span>
+                <span class="logo-sub">Оптовые поставки с 2012 года</span>
+            </a>
+
+            <div class="search-box">
+                <input type="text" placeholder="Поиск по каталогу (например: швабра, кастрюля)...">
+                <button type="button" class="btn btn-primary">Найти</button>
+            </div>
+
+            <div class="header-actions">
+                <a href="./profile.html" class="action-btn">
+                    <img src="./images/icon-user.png" alt="Кабинет" class="action-icon-img">
+                    <span class="action-text">Кабинет</span>
+                </a>
+                <a href="./cart.html" class="action-btn cart-btn">
+                    <img src="./images/icon-cart.png" alt="Корзина" class="action-icon-img">
+                    <span class="action-text">Корзина</span>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumbs">
+            <a href="./index.html">Главная</a>
+            <span>/</span>
+            <span>Личный кабинет</span>
+        </nav>
+
+        <div class="profile-layout">
+            <aside class="profile-sidebar">
+                <div class="profile-user-card">
+                    <div class="profile-user-name" id="sidebarUserName">Иванов Иван Иванович</div>
+                    <span class="status-pill" id="sidebarUserRole">Частное лицо</span>
+                </div>
+
+                <div class="profile-nav">
+                    <button type="button" class="profile-nav-btn active" data-tab="orders">Мои заказы (2)</button>
+                    <button type="button" class="profile-nav-btn" data-tab="settings">Личные данные и реквизиты</button>
+                </div>
+
+                <a href="./index.html" class="profile-logout">← Выйти из аккаунта</a>
+            </aside>
+
+            <section>
+                <div class="profile-card" id="tab-orders">
+                    <div class="profile-card-header">
+                        <h2>История заказов</h2>
+                        <a href="./category-hoz.html" class="btn btn-primary">Перейти в каталог</a>
+                    </div>
+
+                    <div class="order-item">
+                        <div class="order-top">
+                            <span class="order-num">Заказ № 1048 от 01.12.2026</span>
+                            <span class="order-status status-process">Собирается на складе</span>
+                        </div>
+                        <div class="order-details">
+                            Способ получения: Самовывоз (г. Вологда, Окружное ш., 15) • Оплата: Картой при получении
+                        </div>
+                        <div class="order-bottom">
+                            <span>Позиций в заказе: <b>3 шт.</b> (Розничный прайс)</span>
+                            <span class="order-total">Сумма: <strong>2 690 руб.</strong></span>
+                        </div>
+                    </div>
+
+                    <div class="order-item">
+                        <div class="order-top">
+                            <span class="order-num">Заказ № 0984 от 18.11.2026</span>
+                            <span class="order-status status-done">Выполнен и отгружен</span>
+                        </div>
+                        <div class="order-details">
+                            Способ получения: Доставка автопарком ТД «УютОпт» • Оплата: Безналичный расчёт (счёт с НДС)
+                        </div>
+                        <div class="order-bottom">
+                            <span>Позиций в заказе: <b>14 шт.</b> (Оптовый прайс)</span>
+                            <span class="order-total">Сумма: <strong>14 250 руб.</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card" id="tab-settings" style="display: none;">
+                    <div class="profile-card-header">
+                        <h2>Личные данные и реквизиты</h2>
+                        <div class="mode-switch">
+                            <button type="button" class="mode-btn active" data-profile-role="retail">Частное лицо</button>
+                            <button type="button" class="mode-btn" data-profile-role="opt">Юрлицо / ИП</button>
+                        </div>
+                    </div>
+
+                    <form action="#" method="POST" class="order-form" id="profileForm">
+                        <div class="form-group">
+                            <label for="prof_name" class="form-label">ФИО контактного лица *</label>
+                            <input type="text" id="prof_name" name="fullname" value="Иванов Иван Иванович" required>
+                        </div>
+
+                        <div class="form-row-2" id="profCompanyGroup" style="display: none;">
+                            <div class="form-group">
+                                <label for="prof_company" class="form-label">Название организации *</label>
+                                <input type="text" id="prof_company" name="company_name" value="ООО «СтройМаркет»">
+                            </div>
+                            <div class="form-group">
+                                <label for="prof_inn" class="form-label">ИНН *</label>
+                                <input type="text" id="prof_inn" name="inn" maxlength="12" value="3525000000">
+                            </div>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="prof_email" class="form-label">Электронная почта *</label>
+                                <input type="email" id="prof_email" name="email" value="example@mail.ru" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="prof_phone" class="form-label">Контактный телефон *</label>
+                                <input type="tel" id="prof_phone" name="phone" value="8 (999) 999-99-99" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prof_address" class="form-label">Адрес доставки по умолчанию</label>
+                            <input type="text" id="prof_address" name="address" placeholder="г. Вологда, ул. Ленинградская, д. 45, кв. 12">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Сохранить изменения</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-logo">ТД «УЮТОПТ»</div>
+                <p>Многопрофильный оптово-розничный торговый дом. Поставки товаров народного потребления напрямую от производителей.</p>
+            </div>
+            <div>
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="./index.html#catalog">Популярные товары</a></li>
+                    <li><a href="./index.html#wholesale">Оптовым клиентам</a></li>
+                    <li><a href="./index.html#about">О торговом доме</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Телефон: <b>8 (999) 999-99-99</b></p>
+                <p>Почта: example@mail.ru</p>
+                <p>Адрес: г. Вологда</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Торговый дом «УютОпт». Все права защищены.</div>
+        </div>
+    </footer>
+
+    <script src="./cart.js"></script>
+    <script>
+        const navBtns = document.querySelectorAll('.profile-nav-btn');
+        const tabOrders = document.getElementById('tab-orders');
+        const tabSettings = document.getElementById('tab-settings');
+
+        navBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                navBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                if (btn.dataset.tab === 'orders') {
+                    tabOrders.style.display = 'block';
+                    tabSettings.style.display = 'none';
+                } else {
+                    tabOrders.style.display = 'none';
+                    tabSettings.style.display = 'block';
+                }
+            });
+        });
+
+        const roleBtns = document.querySelectorAll('[data-profile-role]');
+        const companyGroup = document.getElementById('profCompanyGroup');
+        const sidebarRole = document.getElementById('sidebarUserRole');
+
+        roleBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                roleBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                if (btn.dataset.profileRole === 'opt') {
+                    companyGroup.style.display = 'grid';
+                    sidebarRole.textContent = 'Юрлицо / ИП (Опт)';
+                    sidebarRole.classList.add('opt-active');
+                } else {
+                    companyGroup.style.display = 'none';
+                    sidebarRole.textContent = 'Частное лицо';
+                    sidebarRole.classList.remove('opt-active');
+                }
+            });
+        });
+
+        document.getElementById('profileForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const newName = document.getElementById('prof_name').value.trim();
+            if (newName) {
+                document.getElementById('sidebarUserName').textContent = newName;
+            }
+            showToast('Личные данные успешно сохранены');
+        });
+    </script>
+</body>
+</html>
